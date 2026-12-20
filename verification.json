@@ -1,0 +1,10 @@
+{
+  "slug": "databricks-engineering",
+  "lessons": 27,
+  "modules": 9,
+  "nodeTests": 8,
+  "executionChecks": 116,
+  "sourceHash": "b82b7d719fc901133d8b892eedabbd788ceb7a2e82935d7471533024b2bc94af",
+  "status": "passed",
+  "runtime": "Pyodide 0.27.7"
+}
